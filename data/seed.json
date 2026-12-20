@@ -1,0 +1,154 @@
+{
+ "settings": {
+  "whatsapp": "",
+  "instagram": "",
+  "facebook": "",
+  "tiktok": ""
+ },
+ "products": [
+  {
+   "id": "p01",
+   "name": "Set legging seamless gris y top blanco",
+   "category": "Mujer",
+   "price": 129,
+   "image": "/seed/p01.jpg",
+   "order": 100
+  },
+  {
+   "id": "p02",
+   "name": "Conjunto negro de compresión y short",
+   "category": "Hombre",
+   "price": 159,
+   "image": "/seed/p02.jpg",
+   "order": 99
+  },
+  {
+   "id": "p03",
+   "name": "Jogger azul marino y polo sin mangas",
+   "category": "Hombre",
+   "price": 139,
+   "image": "/seed/p03.jpg",
+   "order": 98
+  },
+  {
+   "id": "p04",
+   "name": "Conjunto top y legging azul acero",
+   "category": "Mujer",
+   "price": 149,
+   "image": "/seed/p04.jpg",
+   "order": 97
+  },
+  {
+   "id": "p05",
+   "name": "Top deportivo y legging negro",
+   "category": "Mujer",
+   "price": 119,
+   "image": "/seed/p05.jpg",
+   "order": 96
+  },
+  {
+   "id": "p06",
+   "name": "Pelota de fútbol",
+   "category": "Accesorios",
+   "price": 79,
+   "image": "/seed/p06.jpg",
+   "order": 95
+  },
+  {
+   "id": "p07",
+   "name": "Bolso deportivo azul",
+   "category": "Accesorios",
+   "price": 99,
+   "image": "/seed/p07.jpg",
+   "order": 94
+  },
+  {
+   "id": "p08",
+   "name": "Rodillera de compresión",
+   "category": "Accesorios",
+   "price": 69,
+   "image": "/seed/p08.jpg",
+   "order": 93
+  },
+  {
+   "id": "p09",
+   "name": "Gafas de natación",
+   "category": "Accesorios",
+   "price": 59,
+   "image": "/seed/p09.jpg",
+   "order": 92
+  },
+  {
+   "id": "p10",
+   "name": "Botella deportiva verde",
+   "category": "Accesorios",
+   "price": 49,
+   "image": "/seed/p10.jpg",
+   "order": 91
+  },
+  {
+   "id": "p11",
+   "name": "Botella con tapa de pico",
+   "category": "Accesorios",
+   "price": 45,
+   "image": "/seed/p11.jpg",
+   "order": 90
+  },
+  {
+   "id": "p12",
+   "name": "Mancuerna hexagonal",
+   "category": "Accesorios",
+   "price": 55,
+   "image": "/seed/p12.jpg",
+   "order": 89
+  },
+  {
+   "id": "p13",
+   "name": "Muñequeras azules (par)",
+   "category": "Accesorios",
+   "price": 29,
+   "image": "/seed/p13.jpg",
+   "order": 88
+  },
+  {
+   "id": "p14",
+   "name": "Polo blanco de compresión manga larga",
+   "category": "Hombre",
+   "price": 89,
+   "image": "/seed/p14.jpg",
+   "order": 87
+  },
+  {
+   "id": "p15",
+   "name": "Polo deportivo morado",
+   "category": "Hombre",
+   "price": 79,
+   "image": "/seed/p15.jpg",
+   "order": 86
+  },
+  {
+   "id": "p16",
+   "name": "Top negro y buzo gris",
+   "category": "Mujer",
+   "price": 109,
+   "image": "/seed/p16.jpg",
+   "order": 85
+  },
+  {
+   "id": "p17",
+   "name": "Polo negro holgado",
+   "category": "Mujer",
+   "price": 75,
+   "image": "/seed/p17.jpg",
+   "order": 84
+  },
+  {
+   "id": "p18",
+   "name": "Top deportivo azul y legging",
+   "category": "Mujer",
+   "price": 129,
+   "image": "/seed/p18.jpg",
+   "order": 83
+  }
+ ]
+}
